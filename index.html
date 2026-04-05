@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Anand Palanisamy — Principal PEGA Lead Business Architect. 26 years in enterprise IT, 14 in PEGA. Decisioning systems for 90M+ customers. Verizon, AmEx, Deloitte, Pfizer, Bank of America." />
+  <title>Anand Palanisamy — PEGA Lead Business Architect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Primary navigation">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo" aria-label="Anand Palanisamy — home">
+        <svg class="nav__logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 74"
+             role="img" aria-label="Anand Palanisamy logo" focusable="false">
+          <!-- Mark: bordered AP square -->
+          <rect x="1" y="5" width="64" height="64" fill="#07090F" stroke="#C9A96E" stroke-width="1.25"/>
+          <rect x="1" y="66.25" width="64" height="2.75" fill="#C9A96E"/>
+          <defs><clipPath id="nav-mark-clip"><rect x="1" y="5" width="64" height="64"/></clipPath></defs>
+          <line x1="1" y1="5" x2="65" y2="69" stroke="#C9A96E" stroke-width="0.5" opacity="0.1" clip-path="url(#nav-mark-clip)"/>
+          <text x="33" y="38" text-anchor="middle" dominant-baseline="central"
+                font-family="'Cormorant Garamond', Georgia, serif"
+                font-size="21" font-weight="600" letter-spacing="4" fill="#EDE9E3">AP</text>
+          <!-- Divider -->
+          <line x1="86" y1="14" x2="86" y2="60" stroke="#C9A96E" stroke-width="0.75" opacity="0.35"/>
+          <!-- Name only — subtitle removed for legibility at nav size -->
+          <text x="102" y="37" dominant-baseline="central"
+                font-family="'Cormorant Garamond', Georgia, serif"
+                font-size="27" font-weight="600" letter-spacing="2.5" fill="#EDE9E3">ANAND PALANISAMY</text>
+        </svg>
+      </a>
+      <ul class="nav__links" role="list">
+        <li><a href="#about"    class="nav__link">About</a></li>
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#why"      class="nav__link">Why Me</a></li>
+        <li><a href="#contact"  class="nav__link">Contact</a></li>
+        <!-- TODO: replace YOUR_CALENDLY_LINK with your Calendly or Cal.com URL -->
+        <li><a href="https://calendly.com/YOUR_CALENDLY_LINK" class="btn btn--nav" target="_blank" rel="noopener noreferrer">Book a Call</a></li>
+      </ul>
+      <button class="nav__toggle" id="navToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navMobile">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="navMobile" aria-hidden="true">
+      <ul role="list">
+        <li><a href="#about"    class="nav__mobile-link">About</a></li>
+        <li><a href="#services" class="nav__mobile-link">Services</a></li>
+        <li><a href="#why"      class="nav__mobile-link">Why Me</a></li>
+        <li><a href="#contact"  class="nav__mobile-link">Contact</a></li>
+        <li><a href="https://calendly.com/YOUR_CALENDLY_LINK" class="btn btn--gold nav__mobile-cta" target="_blank" rel="noopener noreferrer">Book a Call</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ============================================================
+         HERO
+    ============================================================ -->
+    <section class="hero" id="hero" aria-labelledby="hero-headline">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__container">
+
+        <div class="hero__eyebrow animate-up">
+          <span>PEGA Lead Business Architect</span>
+          <span class="eyebrow__sep" aria-hidden="true">·</span>
+          <span>Frisco, TX</span>
+          <span class="eyebrow__sep" aria-hidden="true">·</span>
+          <span>26 Years in Enterprise IT</span>
+        </div>
+
+        <h1 class="hero__headline animate-up anim-d1" id="hero-headline">
+          Your PEGA program<br />
+          should be delivering<br />
+          <em>by now.</em>
+        </h1>
+
+        <p class="hero__sub animate-up anim-d2">
+          If it isn't — decisions not landing, cases breaking, business still can't see ROI — the problem
+          is almost never the platform. It's the gap between what was designed and what the business actually
+          needed. I close that gap. I've done it at Verizon, American Express, Deloitte, Pfizer, and Bank of America.
+        </p>
+
+        <div class="hero__actions animate-up anim-d3">
+          <a href="#contact" class="btn btn--primary">Tell Me What's Not Working &rarr;</a>
+          <a href="#about"   class="btn btn--ghost">See My Work</a>
+        </div>
+
+        <div class="hero__stats animate-up anim-d4" role="list" aria-label="Key metrics">
+          <div class="stat" role="listitem">
+            <span class="stat__num" data-target="90" data-suffix="M+">0</span>
+            <span class="stat__label">Customers<br />served</span>
+          </div>
+          <div class="stat__sep" aria-hidden="true"></div>
+          <div class="stat" role="listitem">
+            <span class="stat__num" data-target="60" data-suffix="K">0</span>
+            <span class="stat__label">Agents<br />retooled</span>
+          </div>
+          <div class="stat__sep" aria-hidden="true"></div>
+          <div class="stat" role="listitem">
+            <span class="stat__num" data-prefix="$" data-target="40" data-suffix="M/yr">0</span>
+            <span class="stat__label">Annual savings<br />delivered</span>
+          </div>
+          <div class="stat__sep" aria-hidden="true"></div>
+          <div class="stat" role="listitem">
+            <span class="stat__num" data-target="26" data-suffix=" yrs">0</span>
+            <span class="stat__label">In enterprise<br />IT</span>
+          </div>
+          <div class="stat__sep" aria-hidden="true"></div>
+          <div class="stat" role="listitem">
+            <span class="stat__num" data-target="14" data-suffix=" yrs">0</span>
+            <span class="stat__label">In PEGA<br />specifically</span>
+          </div>
+        </div>
+
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT
+    ============================================================ -->
+    <section class="about section" id="about" aria-labelledby="about-headline">
+      <div class="container">
+        <div class="section-label reveal">About</div>
+        <div class="about__grid">
+
+          <div class="about__left reveal">
+            <h2 class="about__headline" id="about-headline">
+              The gap between what the business says it needs<br />
+              and what gets built —<br />
+              <em>that's where programs fail.</em>
+            </h2>
+            <div class="about__body">
+              <p>
+                I'm Anand — a PEGA Lead Business Architect with 26 years in enterprise IT and 14 years
+                inside the PEGA platform. I started in 1999 with an electrical engineering degree from
+                College of Engineering Guindy in Chennai. I didn't plan to become a PEGA specialist.
+                I became one because PEGA kept showing up at the hardest problems.
+              </p>
+              <p>
+                How does a bank track 250,000 documents without losing them? How does a telecom company
+                serve 90 million customers as if each one is the only one? How does a global employer
+                services firm move 250,000 mobility professionals through a process that used to run on
+                spreadsheets? I was there for all of it.
+              </p>
+              <p>
+                Nine years at American Express building PEGA COE capability. United HealthCare. Bank of
+                America. Pfizer. Deloitte. And since 2020, Verizon Wireless — where I built the NBX
+                decisioning system for 90M+ customers, retooled 60,000 sales agents via a
+                Salesforce-to-PEGA migration saving $40M/yr, and in 2024, implemented Gen AI inside PEGA
+                for sales reps at point of conversation.
+              </p>
+              <p>
+                I hold five PEGA certifications — PCBA, PCDC, PCDS, PCMC — plus PMP & CSM. The credential
+                that matters most isn't on a badge. It's the ability to sit with a business stakeholder,
+                understand what they actually need, and translate it into something a development team can
+                build — and a customer can feel.
+              </p>
+            </div>
+          </div>
+
+          <aside class="about__right reveal reveal-d1" aria-label="Credentials and industries">
+            <div class="about__card">
+              <!-- TODO P1: Replace the placeholder div below with your headshot.
+                   Drop a square image (min 200×200px) into my-site/ and change to:
+                   <img class="about__photo" src="anand.jpg" alt="Anand Palanisamy"> -->
+              <div class="about__photo-wrap">
+                <div class="about__photo about__photo--placeholder" aria-hidden="true"></div>
+              </div>
+              <div class="card-rule"></div>
+              <div class="about__card-section">
+                <div class="card-label">Certifications</div>
+                <div class="cert-grid">
+                  <span class="cert-badge" title="PEGA Certified Business Architect">PCBA</span>
+                  <span class="cert-badge" title="PEGA Certified Decisioning Consultant">PCDC</span>
+                  <span class="cert-badge" title="PEGA Certified Data Scientist">PCDS</span>
+                  <span class="cert-badge" title="PEGA Certified DCO Architect">PCMC</span>
+                  <span class="cert-badge" title="Project Management Professional">PMP</span>
+                  <span class="cert-badge" title="Certified Scrum Master">CSM</span>
+                </div>
+              </div>
+              <div class="card-rule"></div>
+              <div class="about__card-section">
+                <div class="card-label">Industries &amp; Clients</div>
+                <ul class="industry-list" role="list">
+                  <li><span>Telecom</span><span class="industry-co">Verizon Wireless</span></li>
+                  <li><span>Banking</span><span class="industry-co">American Express</span></li>
+                  <li><span>Employer Services</span><span class="industry-co">Deloitte</span></li>
+                  <li><span>Life Sciences</span><span class="industry-co">Pfizer</span></li>
+                  <li><span>Mortgage</span><span class="industry-co">Bank of America</span></li>
+                  <li><span>Healthcare</span><span class="industry-co">United HealthCare</span></li>
+                </ul>
+              </div>
+              <div class="card-rule"></div>
+              <div class="about__card-section">
+                <div class="card-label">Location</div>
+                <p class="location-text">Frisco, TX &nbsp;·&nbsp; US Citizen</p>
+              </div>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SERVICES
+    ============================================================ -->
+    <section class="services section" id="services" aria-labelledby="services-headline">
+      <div class="container">
+        <div class="section-label reveal">Services</div>
+        <h2 class="section-headline reveal" id="services-headline">
+          Five places PEGA programs<br />get stuck.
+        </h2>
+        <p class="section-sub reveal">
+          Each maps to a real failure mode I've seen — and corrected — inside enterprise programs.
+          Pick the one that sounds like your situation.
+        </p>
+
+        <div class="services__grid">
+
+          <article class="svc-card reveal" aria-labelledby="svc1-title">
+            <div class="svc-card__num" aria-hidden="true">01</div>
+            <div class="svc-card__body">
+              <h3 class="svc-card__title" id="svc1-title">PEGA Decisioning &amp; CDH</h3>
+              <p class="svc-card__problem">
+                Your CDH is live. Decisions are technically firing. But conversion isn't moving
+                &amp; the business doesn't trust the output.
+              </p>
+              <p class="svc-card__what">
+                Next Best Action strategy, 1:1 personalization, ADM tuning, ML model integration,
+                omni-channel arbitration — designed from the business objective down, not the config up.
+              </p>
+              <div class="svc-card__proof">
+                <span class="proof-tag">Proof</span>
+                <span>NBX at Verizon — personalized decisioning for 90M+ customers across all channels.
+                Plus: led the Engage → PEGA Decisioning migration.</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="svc-card reveal reveal-d1" aria-labelledby="svc2-title">
+            <div class="svc-card__num" aria-hidden="true">02</div>
+            <div class="svc-card__body">
+              <h3 class="svc-card__title" id="svc2-title">PEGA Case Management</h3>
+              <p class="svc-card__problem">
+                The case model was designed too fast. Rework is compounding every sprint.
+              </p>
+              <p class="svc-card__what">
+                Case type definition, stage &amp; step architecture, process flow design, DCO workshop
+                facilitation — from inception through elaboration, with distributed global teams.
+              </p>
+              <div class="svc-card__proof">
+                <span class="proof-tag">Proof</span>
+                <span>Tracker 2.0 at Deloitte — 5,000 internal &amp; 250,000 external global mobility
+                professionals migrated off legacy. Multiple regulatory jurisdictions. It held.</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="svc-card reveal reveal-d2" aria-labelledby="svc3-title">
+            <div class="svc-card__num" aria-hidden="true">03</div>
+            <div class="svc-card__body">
+              <h3 class="svc-card__title" id="svc3-title">AI-Augmented BA Delivery</h3>
+              <p class="svc-card__problem">
+                Your BA team is generating artifacts at the pace of 2019. Requirements lag.
+                Discovery questions are too shallow.
+              </p>
+              <p class="svc-card__what">
+                AI-augmented business analysis to accelerate requirements, process flows &amp; stakeholder
+                artifacts. Plus: Gen AI inside PEGA — customer journey surfacing, past interaction
+                summaries, live Q&amp;A at point of conversation.
+              </p>
+              <div class="svc-card__proof">
+                <span class="proof-tag">Proof</span>
+                <span>Gen AI in Lead Management at Verizon (2024) — sales reps get full customer journey
+                summaries in-conversation. In production, not on a roadmap.</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="svc-card reveal" aria-labelledby="svc4-title">
+            <div class="svc-card__num" aria-hidden="true">04</div>
+            <div class="svc-card__body">
+              <h3 class="svc-card__title" id="svc4-title">PEGA Blueprint &amp; Architecture</h3>
+              <p class="svc-card__problem">
+                Six months in and the architecture is already being re-debated. No one aligned on the
+                enterprise design before the build started.
+              </p>
+              <p class="svc-card__what">
+                PEGA Blueprint-led enterprise architecture — translating business intent into a structured
+                PEGA architecture before a line of configuration is written. The investment that prevents
+                the month-six conversation from happening.
+              </p>
+              <div class="svc-card__proof">
+                <span class="proof-tag">Proof</span>
+                <span>Active in current client engagements. Primary offering for programs at the pre-build
+                stage where getting it right once is cheaper than fixing it twice.</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="svc-card svc-card--wide reveal reveal-d1" aria-labelledby="svc5-title">
+            <div class="svc-card__num" aria-hidden="true">05</div>
+            <div class="svc-card__body svc-card__body--wide">
+              <div class="svc-wide__left">
+                <h3 class="svc-card__title" id="svc5-title">Legacy Migration Strategy</h3>
+                <p class="svc-card__problem">
+                  The migration plan looks clean on paper. The data complexity &amp; workflow differences
+                  are not on the plan.
+                </p>
+              </div>
+              <div class="svc-wide__right">
+                <p class="svc-card__what">
+                  End-to-end migration strategy for Salesforce → PEGA, Engage → PEGA Decisioning,
+                  legacy → PEGA Case Management. Sequencing, data mapping, rollout phasing, cutover
+                  planning — built around actual failure modes, not a generic playbook.
+                </p>
+                <div class="svc-card__proof">
+                  <span class="proof-tag">Proof</span>
+                  <span>Salesforce → PEGA Lead Management for 60,000 Verizon agents. $40M/yr in savings.
+                  Exit criteria defined before sprint one — not after.</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         DIFFERENTIATORS
+    ============================================================ -->
+    <section class="diff section" id="why" aria-labelledby="diff-headline">
+      <div class="container">
+        <div class="section-label reveal">Why This Practice</div>
+        <h2 class="section-headline reveal" id="diff-headline">
+          Three things harder to find<br />than you'd think.
+        </h2>
+
+        <div class="diff__list">
+
+          <div class="diff__item reveal">
+            <div class="diff__num" aria-hidden="true">01</div>
+            <div class="diff__content">
+              <h3 class="diff__title">Someone who speaks both languages.</h3>
+              <p class="diff__body">
+                PCBA + PCDC + PCDS in one practitioner. I can facilitate a business workshop in the morning
+                and review a decisioning strategy with architects in the afternoon. Most programs use two
+                different people for this. The gap between them is where misalignment lives — and where
+                programs start to slip.
+              </p>
+            </div>
+          </div>
+
+          <div class="diff__item reveal reveal-d1">
+            <div class="diff__num" aria-hidden="true">02</div>
+            <div class="diff__content">
+              <h3 class="diff__title">A reference list, not a logo list.</h3>
+              <p class="diff__body">
+                Verizon. American Express. Deloitte. Pfizer. Bank of America. I can name the program,
+                the year, the challenge, and the outcome — not just the brand on the slide. That
+                specificity is what you're actually hiring. The credential stack is context; the delivery
+                record is the proof.
+              </p>
+            </div>
+          </div>
+
+          <div class="diff__item reveal reveal-d2">
+            <div class="diff__num" aria-hidden="true">03</div>
+            <div class="diff__content">
+              <h3 class="diff__title">26 years of experience that didn't stop in 2020.</h3>
+              <p class="diff__body">
+                Gen AI in PEGA. AI-augmented BA tooling. PEGA Blueprint. These are live capabilities
+                inside current engagements — not on a roadmap, not in a sandbox. Experience that stops
+                updating stops compounding. Mine hasn't.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CTA BAND
+    ============================================================ -->
+    <section class="cta-band reveal" aria-labelledby="cta-headline">
+      <div class="container cta-band__inner">
+        <div class="cta-band__text">
+          <h2 class="cta-band__headline" id="cta-headline">
+            If your program is stalled,<br />let's figure out why.
+          </h2>
+          <p class="cta-band__sub">
+            Most PEGA programs that are underperforming know something is wrong — they just can't name it
+            precisely. A 30-minute conversation usually gets there. No proposal until we've talked.
+            No pitch until we understand the problem.
+          </p>
+        </div>
+        <div class="cta-band__action">
+          <a href="https://calendly.com/YOUR_CALENDLY_LINK" class="btn btn--dark btn--lg" target="_blank" rel="noopener noreferrer">Book a 30-Minute Call &rarr;</a>
+          <span class="cta-band__note">No pitch deck. Just the problem.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT
+    ============================================================ -->
+    <section class="contact section" id="contact" aria-labelledby="contact-headline">
+      <div class="container contact__grid">
+
+        <div class="contact__left reveal">
+          <div class="section-label">Contact</div>
+          <h2 class="contact__headline" id="contact-headline">
+            Let's talk about your<br />PEGA program.
+          </h2>
+          <p class="contact__body">
+            Tell me what you're trying to solve — what's working, what isn't, what's on the line.
+            I'll tell you honestly whether I can help. If I can't, I'll say so.
+          </p>
+          <nav class="contact__links" aria-label="Contact links">
+            <a href="https://www.linkedin.com/in/anandakumar-palanisamy-602b283b"
+               class="contact__link" target="_blank" rel="noopener noreferrer">
+              <span class="contact__link-label">LinkedIn Profile</span>
+              <span class="contact__link-arrow" aria-hidden="true">→</span>
+            </a>
+            <!-- TODO: replace YOUR_EMAIL with your real address, e.g. anand@yourdomain.com -->
+            <a href="mailto:YOUR_EMAIL" class="contact__link">
+              <span class="contact__link-label">Send a direct email</span>
+              <span class="contact__link-arrow" aria-hidden="true">→</span>
+            </a>
+          </nav>
+        </div>
+
+        <div class="contact__right reveal reveal-d1">
+          <!-- TODO: Sign up at formspree.io, create a form, then replace YOUR_FORM_ID below -->
+          <form class="contact-form" id="contactForm" novalidate aria-label="Contact form"
+                method="POST" action="https://formspree.io/f/YOUR_FORM_ID">
+            <div class="form-group">
+              <label class="form-label" for="f-name">Your Name <span class="req" aria-hidden="true">*</span></label>
+              <input class="form-input" type="text" id="f-name" name="name"
+                     placeholder="Jane Smith" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="f-company">Company</label>
+              <input class="form-input" type="text" id="f-company" name="company"
+                     placeholder="Acme Corp" autocomplete="organization" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="f-email">Email Address <span class="req" aria-hidden="true">*</span></label>
+              <input class="form-input" type="email" id="f-email" name="email"
+                     placeholder="jane@acme.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="f-message">What are you trying to solve? <span class="req" aria-hidden="true">*</span></label>
+              <textarea class="form-input form-textarea" id="f-message" name="message"
+                        placeholder="Describe your PEGA program situation — what's working, what isn't, what's on the line."
+                        rows="5" required></textarea>
+            </div>
+            <button class="btn btn--primary btn--full" type="submit">Send Message &rarr;</button>
+            <div class="form-error" id="formError" role="alert" aria-live="assertive"></div>
+            <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+              Message sent. I'll be in touch within 24 hours.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__monogram" aria-hidden="true">AP</span>
+        <div>
+          <div class="footer__name">Anandakumar Palanisamy</div>
+          <div class="footer__title">Principal PEGA Lead Business Architect &nbsp;·&nbsp; Associate Director, Cognizant</div>
+        </div>
+      </div>
+      <div class="footer__meta">
+        <span>PCBA &nbsp;·&nbsp; PCDC &nbsp;·&nbsp; PCDS &nbsp;·&nbsp; PCMC &nbsp;·&nbsp; PMP &nbsp;·&nbsp; CSM</span>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__copy">Frisco, TX &nbsp;·&nbsp; US Citizen &nbsp;·&nbsp; Available for enterprise engagements</span>
+        <a href="https://www.linkedin.com/in/anandakumar-palanisamy-602b283b"
+           class="footer__li" target="_blank" rel="noopener noreferrer">LinkedIn &rarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       WIDGET GROUP — Q&A Chat + Proposal Intake
+  ============================================================ -->
+  <div class="widget-group" id="widgetGroup">
+
+    <!-- ── Q&A Chat Panel ── -->
+    <div class="chat-panel" id="chatPanel" role="dialog" aria-modal="false" aria-label="Chat with Anand's assistant" hidden>
+      <div class="chat-panel__header">
+        <div class="chat-panel__avatar" aria-hidden="true">AP</div>
+        <div class="chat-panel__meta">
+          <div class="chat-panel__name">Anand's Assistant</div>
+          <div class="chat-panel__status">
+            <span class="chat-status-dot" aria-hidden="true"></span>
+            Online
+          </div>
+        </div>
+        <button class="panel-close" id="chatClose" aria-label="Close chat">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="chat-messages" id="chatMessages" role="log" aria-live="polite" aria-label="Chat messages">
+        <div class="chat-msg chat-msg--bot">
+          <p>Good to have you here. I'm Anand's AI assistant — I can answer questions about his services, background, and how he works. What would you like to know?</p>
+        </div>
+      </div>
+      <div class="chat-typing" id="chatTyping" aria-hidden="true" hidden>
+        <span></span><span></span><span></span>
+      </div>
+      <form class="chat-input-row" id="chatForm" aria-label="Send a message">
+        <input class="chat-input" id="chatInput" type="text" placeholder="Ask something…"
+               autocomplete="off" aria-label="Your message" maxlength="500" />
+        <button class="chat-send" type="submit" aria-label="Send message">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+
+    <!-- ── Proposal Intake Panel ── -->
+    <div class="proposal-panel" id="proposalPanel" role="dialog" aria-modal="false" aria-label="Get a proposal — step 1 of 6" hidden>
+      <div class="proposal-panel__header">
+        <div class="proposal-panel__icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+            <polyline points="10 9 9 9 8 9"/>
+          </svg>
+        </div>
+        <div class="proposal-panel__meta">
+          <div class="proposal-panel__name">Get a Proposal</div>
+          <div class="proposal-panel__sub">Tailored to your situation</div>
+        </div>
+        <button class="panel-close" id="proposalClose" aria-label="Close proposal">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <!-- Progress bar -->
+      <div class="proposal-progress" id="proposalProgress">
+        <div class="proposal-progress__track">
+          <div class="proposal-progress__fill" id="proposalFill"></div>
+        </div>
+        <span class="proposal-progress__label" id="proposalStepLabel">Step 1 of 6</span>
+      </div>
+      <div class="chat-messages" id="proposalMessages" role="log" aria-live="polite" aria-label="Proposal intake messages">
+      </div>
+      <div class="chat-typing" id="proposalTyping" aria-hidden="true" hidden>
+        <span></span><span></span><span></span>
+      </div>
+      <form class="chat-input-row" id="proposalForm" aria-label="Send response">
+        <input class="chat-input" id="proposalInput" type="text" placeholder="Your answer…"
+               autocomplete="off" aria-label="Your response" maxlength="500" />
+        <button class="chat-send" type="submit" aria-label="Send response">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+
+    <!-- ── Launcher buttons ── -->
+    <div class="widget-launchers" id="widgetLaunchers">
+      <button class="widget-btn widget-btn--proposal" id="proposalBubble" aria-label="Get a Proposal" aria-expanded="false">
+        <span class="widget-btn__icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </span>
+        <span class="widget-btn__label">Get a Proposal</span>
+      </button>
+      <button class="widget-btn widget-btn--chat" id="chatBubble" aria-label="Ask me anything" aria-expanded="false">
+        <span class="widget-btn__icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+        </span>
+        <span class="widget-btn__label">Ask me anything</span>
+      </button>
+    </div>
+
+  </div>
+
+  <script>
+    // ── Remove no-js class ──────────────────────────────────────
+    document.documentElement.classList.remove('no-js');
+
+    // ── Nav: scroll-triggered frosted glass ────────────────────
+    const nav = document.getElementById('nav');
+    const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 50);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // ── Nav: mobile menu toggle ────────────────────────────────
+    const navToggle  = document.getElementById('navToggle');
+    const navMobile  = document.getElementById('navMobile');
+
+    navToggle.addEventListener('click', () => {
+      const open = navMobile.classList.toggle('open');
+      navToggle.classList.toggle('open', open);
+      navToggle.setAttribute('aria-expanded', String(open));
+      navMobile.setAttribute('aria-hidden',   String(!open));
+      document.body.style.overflow = open ? 'hidden' : '';
+    });
+
+    navMobile.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        navMobile.classList.remove('open');
+        navToggle.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+        navMobile.setAttribute('aria-hidden',   'true');
+        document.body.style.overflow = '';
+      });
+    });
+
+    // ── Scroll-reveal ──────────────────────────────────────────
+    const revealObs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          revealObs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -32px 0px' });
+
+    document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+
+    // ── Stat counter animation ─────────────────────────────────
+    function runCounter(el) {
+      const target   = parseInt(el.dataset.target, 10);
+      const prefix   = el.dataset.prefix || '';
+      const suffix   = el.dataset.suffix || '';
+      const duration = 1600;
+      const t0       = performance.now();
+
+      function tick(now) {
+        const p       = Math.min((now - t0) / duration, 1);
+        const eased   = 1 - Math.pow(1 - p, 3); // ease-out cubic
+        const current = Math.round(eased * target);
+        el.textContent = prefix + current + suffix;
+        if (p < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    }
+
+    const counterObs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          runCounter(e.target);
+          counterObs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.6 });
+
+    document.querySelectorAll('.stat__num[data-target]').forEach(el => counterObs.observe(el));
+
+    // ── Contact form — Formspree ───────────────────────────────
+    const form      = document.getElementById('contactForm');
+    const formError = document.getElementById('formError');
+    const formSucc  = document.getElementById('formSuccess');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      formError.textContent  = '';
+      formError.style.display = 'none';
+
+      const name  = form.querySelector('#f-name').value.trim();
+      const email = form.querySelector('#f-email').value.trim();
+      const msg   = form.querySelector('#f-message').value.trim();
+
+      // Client-side validation
+      if (!name || !email || !msg) {
+        formError.textContent  = 'Please fill in all required fields.';
+        formError.style.display = 'block';
+        return;
+      }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        formError.textContent  = 'Please enter a valid email address.';
+        formError.style.display = 'block';
+        return;
+      }
+
+      const btn = form.querySelector('button[type="submit"]');
+      const originalText = btn.textContent;
+      btn.textContent = 'Sending…';
+      btn.disabled    = true;
+
+      try {
+        const res = await fetch(form.action, {
+          method:  'POST',
+          body:    new FormData(form),
+          headers: { 'Accept': 'application/json' }
+        });
+
+        if (res.ok) {
+          form.style.display     = 'none';
+          formSucc.style.display = 'block';
+        } else {
+          const data = await res.json().catch(() => ({}));
+          formError.textContent  = data.error || 'Something went wrong. Please email me directly.';
+          formError.style.display = 'block';
+          btn.textContent = originalText;
+          btn.disabled    = false;
+        }
+      } catch {
+        formError.textContent  = 'Network error. Please try again or email me directly.';
+        formError.style.display = 'block';
+        btn.textContent = originalText;
+        btn.disabled    = false;
+      }
+    });
+
+    // ── Widget group: Q&A Chat + Proposal Intake ──────────────
+    (function () {
+      // ── DOM refs ──
+      const launchers      = document.getElementById('widgetLaunchers');
+      const chatBubble     = document.getElementById('chatBubble');
+      const proposalBubble = document.getElementById('proposalBubble');
+      const chatPanel      = document.getElementById('chatPanel');
+      const proposalPanel  = document.getElementById('proposalPanel');
+      const chatClose      = document.getElementById('chatClose');
+      const proposalClose  = document.getElementById('proposalClose');
+
+      // ── Shared panel helpers ──
+      function showPanel(panel, focusEl) {
+        panel.hidden = false;
+        requestAnimationFrame(() => panel.classList.add('is-visible'));
+        if (focusEl) focusEl.focus();
+      }
+      function hidePanel(panel, onDone) {
+        panel.classList.remove('is-visible');
+        panel.addEventListener('transitionend', function h() {
+          panel.hidden = true;
+          panel.removeEventListener('transitionend', h);
+          if (onDone) onDone();
+        });
+      }
+
+      function showLaunchers() { launchers.classList.remove('launchers--hidden'); }
+      function hideLaunchers() { launchers.classList.add('launchers--hidden'); }
+
+      // ── Q&A Chat ──
+      function openChat() {
+        hideLaunchers();
+        chatBubble.setAttribute('aria-expanded', 'true');
+        showPanel(chatPanel, document.getElementById('chatInput'));
+      }
+      function closeChat() {
+        chatBubble.setAttribute('aria-expanded', 'false');
+        hidePanel(chatPanel, showLaunchers);
+      }
+      chatBubble.addEventListener('click', openChat);
+      chatClose.addEventListener('click', closeChat);
+
+      const chatMessages = document.getElementById('chatMessages');
+      const chatTyping   = document.getElementById('chatTyping');
+      const chatForm     = document.getElementById('chatForm');
+      const chatInput    = document.getElementById('chatInput');
+      const chatHistory  = [];
+      let   chatBusy     = false;
+
+      function appendMsg(log, role, text) {
+        const div = document.createElement('div');
+        div.className = 'chat-msg chat-msg--' + (role === 'user' ? 'user' : 'bot');
+        const p = document.createElement('p');
+        p.textContent = text;
+        div.appendChild(p);
+        log.appendChild(div);
+        log.scrollTop = log.scrollHeight;
+      }
+
+      chatForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const text = chatInput.value.trim();
+        if (!text || chatBusy) return;
+        chatBusy = true;
+        appendMsg(chatMessages, 'user', text);
+        chatHistory.push({ role: 'user', content: text });
+        chatInput.value = '';
+        chatInput.disabled = true;
+        chatForm.querySelector('.chat-send').disabled = true;
+        chatTyping.hidden = false; chatTyping.removeAttribute('aria-hidden');
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+        try {
+          const res  = await fetch('/api/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: chatHistory }) });
+          const data = await res.json();
+          chatTyping.hidden = true; chatTyping.setAttribute('aria-hidden', 'true');
+          const reply = data.reply || "Something went wrong — please try the contact form.";
+          appendMsg(chatMessages, 'bot', reply);
+          chatHistory.push({ role: 'assistant', content: reply });
+        } catch {
+          chatTyping.hidden = true; chatTyping.setAttribute('aria-hidden', 'true');
+          appendMsg(chatMessages, 'bot', "Network error. Please use the contact form or LinkedIn to reach Anand directly.");
+        } finally {
+          chatBusy = false;
+          chatInput.disabled = false;
+          chatForm.querySelector('.chat-send').disabled = false;
+          chatInput.focus();
+        }
+      });
+
+      // ── Proposal Intake ──
+      function openProposal() {
+        hideLaunchers();
+        proposalBubble.setAttribute('aria-expanded', 'true');
+        showPanel(proposalPanel, proposalStarted ? document.getElementById('proposalInput') : null);
+        if (!proposalStarted) startIntake();
+      }
+      function closeProposal() {
+        proposalBubble.setAttribute('aria-expanded', 'false');
+        hidePanel(proposalPanel, showLaunchers);
+      }
+      proposalBubble.addEventListener('click', openProposal);
+      proposalClose.addEventListener('click', closeProposal);
+
+      const proposalMessages  = document.getElementById('proposalMessages');
+      const proposalTyping    = document.getElementById('proposalTyping');
+      const proposalForm      = document.getElementById('proposalForm');
+      const proposalInput     = document.getElementById('proposalInput');
+      const proposalFill      = document.getElementById('proposalFill');
+      const proposalStepLabel = document.getElementById('proposalStepLabel');
+      const proposalHistory   = [];
+      let   proposalBusy      = false;
+      let   proposalStarted   = false;
+      let   proposalDone      = false;
+
+      function setStep(n) {
+        proposalFill.style.width = Math.round((n / 6) * 100) + '%';
+        proposalStepLabel.textContent = 'Step ' + n + ' of 6';
+        proposalPanel.setAttribute('aria-label', 'Get a proposal — step ' + n + ' of 6');
+      }
+
+      async function sendProposalMsg(text) {
+        if (proposalBusy || proposalDone) return;
+        proposalBusy = true;
+
+        const isAutoStart = (text === '__auto_start__');
+        if (!isAutoStart) {
+          appendMsg(proposalMessages, 'user', text);
+          proposalHistory.push({ role: 'user', content: text });
+        }
+
+        proposalInput.value = '';
+        proposalInput.disabled = true;
+        proposalForm.querySelector('.chat-send').disabled = true;
+        proposalTyping.hidden = false; proposalTyping.removeAttribute('aria-hidden');
+        proposalMessages.scrollTop = proposalMessages.scrollHeight;
+
+        const payload = isAutoStart
+          ? [{ role: 'user', content: "I'd like to get a proposal." }]
+          : proposalHistory;
+
+        try {
+          const res  = await fetch('/api/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: payload }) });
+          const data = await res.json();
+          proposalTyping.hidden = true; proposalTyping.setAttribute('aria-hidden', 'true');
+
+          const reply = data.reply || "Something went wrong — please try again.";
+          appendMsg(proposalMessages, 'bot', reply);
+
+          if (isAutoStart) proposalHistory.push({ role: 'user', content: "I'd like to get a proposal." });
+          proposalHistory.push({ role: 'assistant', content: reply });
+
+          if (data.intake_step) setStep(data.intake_step);
+
+          if (data.intake_complete) {
+            proposalDone = true;
+            proposalFill.style.width = '100%';
+            proposalStepLabel.textContent = 'Complete';
+            fetch('/api/generate-proposal', {
+              method: 'POST', headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ intake_data: data.intake_data, conversation: proposalHistory })
+            }).catch(() => {});
+          }
+        } catch {
+          proposalTyping.hidden = true; proposalTyping.setAttribute('aria-hidden', 'true');
+          appendMsg(proposalMessages, 'bot', "Network error. Please try the contact form to reach Anand directly.");
+        } finally {
+          proposalBusy = false;
+          if (!proposalDone) {
+            proposalInput.disabled = false;
+            proposalForm.querySelector('.chat-send').disabled = false;
+            proposalInput.focus();
+          }
+        }
+      }
+
+      function startIntake() {
+        proposalStarted = true;
+        sendProposalMsg('__auto_start__');
+      }
+
+      proposalForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const text = proposalInput.value.trim();
+        if (text) sendProposalMsg(text);
+      });
+
+      // ── Close on Escape ──
+      document.addEventListener('keydown', (e) => {
+        if (e.key !== 'Escape') return;
+        if (!chatPanel.hidden)     closeChat();
+        else if (!proposalPanel.hidden) closeProposal();
+      });
+    })();
+  </script>
+</body>
+</html>

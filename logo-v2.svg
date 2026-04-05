@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 98" role="img" aria-label="Anand Palanisamy — PEGA Lead Business Architect">
+  <title>Anand Palanisamy</title>
+  <desc>Typographic logo for Anand Palanisamy, PEGA Lead Business Architect</desc>
+
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,300;1,400&amp;family=Outfit:wght@400;500;600&amp;display=swap');
+      .lg-serif  { font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif; }
+      .lg-sans   { font-family: 'Outfit', 'Trebuchet MS', Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- ═══ TYPOGRAPHIC LOGO ═══════════════════════════════════════
+
+       Design intent:
+         "ANAND"      — italic, gold, generous tracking → warmth & personality
+         "PALANISAMY" — upright, semibold, white, tighter → authority & weight
+         A gold accent dot separates the two registers visually.
+         Subtitle in Outfit small-caps below a rule.
+
+  ════════════════════════════════════════════════════════════════ -->
+
+  <!-- LINE 1 — "ANAND" italic gold -->
+  <text x="0" y="38"
+        dominant-baseline="baseline"
+        class="lg-serif" font-size="42" font-weight="400" font-style="italic"
+        letter-spacing="5" fill="#C9A96E">ANAND</text>
+
+  <!-- Gold accent separator dot -->
+  <circle cx="198" cy="24" r="2.5" fill="#C9A96E" opacity="0.6"/>
+
+  <!-- LINE 2 — "PALANISAMY" upright, white/currentColor, tight -->
+  <text x="0" y="74"
+        dominant-baseline="baseline"
+        class="lg-serif" font-size="42" font-weight="600"
+        letter-spacing="1.5" fill="currentColor">PALANISAMY</text>
+
+  <!-- Gold horizontal rule — full width of the widest line -->
+  <line x1="0" y1="83" x2="356" y2="83"
+        stroke="#C9A96E" stroke-width="0.75"/>
+
+  <!-- Very thin second rule for refined double-line effect -->
+  <line x1="0" y1="85.5" x2="356" y2="85.5"
+        stroke="#C9A96E" stroke-width="0.25" opacity="0.45"/>
+
+  <!-- Subtitle -->
+  <text x="1" y="96"
+        dominant-baseline="hanging"
+        class="lg-sans" font-size="9.5" font-weight="500"
+        letter-spacing="4" fill="#C9A96E" opacity="0.85">PEGA LEAD BUSINESS ARCHITECT</text>
+
+</svg>

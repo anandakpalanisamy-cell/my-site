@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Logo Showcase — Anand Palanisamy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:        #07090F;
+      --bg-2:      #0C1018;
+      --text-1:    #EDE9E3;
+      --text-2:    #7A8499;
+      --gold:      #C9A96E;
+      --gold-dk:   #8E7347;
+      --border:    #1A2032;
+      --ff-d:      'Cormorant Garamond', Georgia, serif;
+      --ff-b:      'Outfit', sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text-1);
+      font-family: var(--ff-b);
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    /* ── Page header ────────────────────────────── */
+    .page-header {
+      padding: 56px 64px 36px;
+      border-bottom: 1px solid var(--border);
+    }
+    .page-header__label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+    .page-header__title {
+      font-family: var(--ff-d);
+      font-size: 36px;
+      font-weight: 500;
+      color: var(--text-1);
+      margin-bottom: 8px;
+    }
+    .page-header__sub {
+      font-size: 14px;
+      color: var(--text-2);
+    }
+
+    /* ── Layout ─────────────────────────────────── */
+    .showcase {
+      padding: 0 64px 80px;
+    }
+
+    .logo-section {
+      padding: 56px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .logo-section:last-child { border-bottom: none; }
+
+    .logo-section__header {
+      margin-bottom: 36px;
+    }
+    .logo-num {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+    .logo-title {
+      font-family: var(--ff-d);
+      font-size: 24px;
+      font-weight: 500;
+      color: var(--text-1);
+      margin-bottom: 4px;
+    }
+    .logo-desc {
+      font-size: 13px;
+      color: var(--text-2);
+      line-height: 1.6;
+    }
+
+    /* ── Background panels ──────────────────────── */
+    .panels {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .panel {
+      padding: 64px 52px;
+      display: flex;
+      flex-direction: column;
+      gap: 48px;
+    }
+    .panel--dark  { background: #07090F; }
+    .panel--mid   { background: #141D2E; }
+    .panel--white { background: #FFFFFF; }
+    .panel--light { background: #F2EDE6; }
+
+    .panel__label {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      margin-bottom: -36px; /* tightens gap to logo */
+    }
+    .panel--dark  .panel__label,
+    .panel--mid   .panel__label { color: #3A4560; }
+    .panel--white .panel__label,
+    .panel--light .panel__label { color: #B0ABA4; }
+
+    /* ── SVG color adaptation ───────────────────── */
+
+    /* Dark backgrounds: text = warm white */
+    .panel--dark  svg,
+    .panel--mid   svg {
+      color: #EDE9E3;
+    }
+
+    /* Light backgrounds: text = near-black */
+    .panel--white svg,
+    .panel--light svg {
+      color: #07090F;
+    }
+
+    /* On light bg, invert the mark square fill to white */
+    .panel--white .v1-mark-bg,
+    .panel--light .v1-mark-bg {
+      fill: #F8F5F0;
+      stroke: #C9A96E;
+    }
+    .panel--white .v1-mark-text,
+    .panel--light .v1-mark-text {
+      fill: #07090F;
+    }
+    .panel--white .v1-mark-bar,
+    .panel--light .v1-mark-bar {
+      fill: #C9A96E;
+    }
+
+    /* ── Sizing variants ─────────────────────────── */
+    .logo-sizes {
+      margin-top: 40px;
+      padding: 32px 40px;
+      background: var(--bg-2);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+    }
+    .logo-sizes__label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 28px;
+    }
+    .sizes-row {
+      display: flex;
+      align-items: flex-end;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .size-item {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .size-item__tag {
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      color: var(--text-2);
+      text-transform: uppercase;
+    }
+
+    /* Sizes via explicit width on svg containers */
+    .size-lg  svg { width: 360px; height: auto; color: var(--text-1); }
+    .size-md  svg { width: 240px; height: auto; color: var(--text-1); }
+    .size-sm  svg { width: 160px; height: auto; color: var(--text-1); }
+    .size-xs  svg { width: 80px;  height: auto; color: var(--text-1); }
+
+    /* ── Colour swatches note ────────────────────── */
+    .note {
+      margin-top: 48px;
+      padding: 24px 32px;
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: 3px;
+      background: rgba(201,169,110,0.04);
+    }
+    .note p {
+      font-size: 13px;
+      color: var(--text-2);
+      line-height: 1.7;
+    }
+    .note strong { color: var(--text-1); font-weight: 500; }
+
+    @media (max-width: 860px) {
+      .showcase, .page-header { padding-left: 28px; padding-right: 28px; }
+      .panels { grid-template-columns: 1fr; }
+      .size-lg svg { width: 100%; }
+      .size-md svg { width: 200px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="page-header">
+    <div class="page-header__label">Brand Assets</div>
+    <h1 class="page-header__title">Logo Options — Anand Palanisamy</h1>
+    <p class="page-header__sub">Two logo directions shown on dark and light backgrounds. Review scale and legibility before choosing.</p>
+  </header>
+
+  <div class="showcase">
+
+    <!-- ═══════════════════════════════════════════════
+         LOGO 1: MARK + WORDMARK
+    ════════════════════════════════════════════════ -->
+    <div class="logo-section">
+      <div class="logo-section__header">
+        <div class="logo-num">Logo Option 01</div>
+        <h2 class="logo-title">Mark + Wordmark</h2>
+        <p class="logo-desc">
+          A bordered AP monogram mark paired with the full name and role title.
+          The mark can be used independently as a favicon or social avatar.
+          Gold bottom-bar accent anchors the mark; a vertical rule separates it from the wordmark.
+        </p>
+      </div>
+
+      <div class="panels">
+
+        <!-- Dark background -->
+        <div class="panel panel--dark">
+          <div class="panel__label">Dark background &nbsp;#07090F</div>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 76" aria-label="Logo V1 on dark background">
+            <style>
+              .lg-serif  { font-family: 'Cormorant Garamond', Georgia, serif; }
+              .lg-sans   { font-family: 'Outfit', 'Trebuchet MS', sans-serif; }
+            </style>
+            <rect x="1" y="5" width="64" height="64" fill="#07090F" stroke="#C9A96E" stroke-width="1.25" class="v1-mark-bg"/>
+            <rect x="1" y="66.25" width="64" height="2.75" fill="#C9A96E" class="v1-mark-bar"/>
+            <line x1="1" y1="5" x2="65" y2="69" stroke="#C9A96E" stroke-width="0.5" opacity="0.1" clip-path="url(#mc1)"/>
+            <defs><clipPath id="mc1"><rect x="1" y="5" width="64" height="64"/></clipPath></defs>
+            <text x="33" y="38" text-anchor="middle" dominant-baseline="central" class="lg-serif v1-mark-text" font-size="21" font-weight="600" letter-spacing="4" fill="#EDE9E3">AP</text>
+            <line x1="86" y1="15" x2="86" y2="61" stroke="#C9A96E" stroke-width="0.75" opacity="0.35"/>
+            <text x="102" y="31" dominant-baseline="central" class="lg-serif" font-size="27" font-weight="600" letter-spacing="2.5" fill="currentColor">ANAND PALANISAMY</text>
+            <line x1="102" y1="47" x2="478" y2="47" stroke="#C9A96E" stroke-width="0.65" opacity="0.4"/>
+            <text x="103" y="61" dominant-baseline="central" class="lg-sans" font-size="10" font-weight="500" letter-spacing="3.8" fill="#C9A96E">PEGA LEAD BUSINESS ARCHITECT</text>
+          </svg>
+        </div>
+
+        <!-- Mid-dark background -->
+        <div class="panel panel--mid">
+          <div class="panel__label">Mid-dark &nbsp;#141D2E</div>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 76" aria-label="Logo V1 on mid-dark background">
+            <style>
+              .lgs2 { font-family: 'Cormorant Garamond', Georgia, serif; }
+              .lgb2 { font-family: 'Outfit', 'Trebuchet MS', sans-serif; }
+            </style>
+            <rect x="1" y="5" width="64" height="64" fill="#0C1018" stroke="#C9A96E" stroke-width="1.25"/>
+            <rect x="1" y="66.25" width="64" height="2.75" fill="#C9A96E"/>
+            <defs><clipPath id="mc2"><rect x="1" y="5" width="64" height="64"/></clipPath></defs>
+            <line x1="1" y1="5" x2="65" y2="69" stroke="#C9A96E" stroke-width="0.5" opacity="0.1" clip-path="url(#mc2)"/>
+            <text x="33" y="38" text-anchor="middle" dominant-baseline="central" class="lgs2" font-size="21" font-weight="600" letter-spacing="4" fill="#EDE9E3">AP</text>
+            <line x1="86" y1="15" x2="86" y2="61" stroke="#C9A96E" stroke-width="0.75" opacity="0.35"/>
+            <text x="102" y="31" dominant-baseline="central" class="lgs2" font-size="27" font-weight="600" letter-spacing="2.5" fill="currentColor">ANAND PALANISAMY</text>
+            <line x1="102" y1="47" x2="478" y2="47" stroke="#C9A96E" stroke-width="0.65" opacity="0.4"/>
+            <text x="103" y="61" dominant-baseline="central" class="lgb2" font-size="10" font-weight="500" letter-spacing="3.8" fill="#C9A96E">PEGA LEAD BUSINESS ARCHITECT</text>
+          </svg>
+        </div>
+
+        <!-- White background -->
+        <div class="panel panel--white">
+          <div class="panel__label">White &nbsp;#FFFFFF</div>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 76" aria-label="Logo V1 on white background">
+            <style>
+              .lgs3 { font-family: 'Cormorant Garamond', Georgia, serif; }
+              .lgb3 { font-family: 'Outfit', 'Trebuchet MS', sans-serif; }
+            </style>
+            <rect x="1" y="5" width="64" height="64" fill="#F5F1EC" stroke="#C9A96E" stroke-width="1.25"/>
+            <rect x="1" y="66.25" width="64" height="2.75" fill="#C9A96E"/>
+            <defs><clipPath id="mc3"><rect x="1" y="5" width="64" height="64"/></clipPath></defs>
+            <line x1="1" y1="5" x2="65" y2="69" stroke="#C9A96E" stroke-width="0.5" opacity="0.12" clip-path="url(#mc3)"/>
+            <text x="33" y="38" text-anchor="middle" dominant-baseline="central" class="lgs3" font-size="21" font-weight="600" letter-spacing="4" fill="#07090F">AP</text>
+            <line x1="86" y1="15" x2="86" y2="61" stroke="#C9A96E" stroke-width="0.75" opacity="0.5"/>
+            <text x="102" y="31" dominant-baseline="central" class="lgs3" font-size="27" font-weight="600" letter-spacing="2.5" fill="#07090F">ANAND PALANISAMY</text>
+            <line x1="102" y1="47" x2="478" y2="47" stroke="#C9A96E" stroke-width="0.65" opacity="0.5"/>
+            <text x="103" y="61" dominant-baseline="central" class="lgb3" font-size="10" font-weight="500" letter-spacing="3.8" fill="#9A7A4E">PEGA LEAD BUSINESS ARCHITECT</text>
+          </svg>
+        </div>
+
+        <!-- Light warm background -->
+        <div class="panel panel--light">
+          <div class="panel__label">Light warm &nbsp;#F2EDE6</div>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 76" aria-label="Logo V1 on light warm background">
+            <style>
+              .lgs4 { font-family: 'Cormorant Garamond', Georgia, serif; }
+              .lgb4 { font-family: 'Outfit', 'Trebuchet MS', sans-serif; }
+            </style>
+            <rect x="1" y="5" width="64" height="64" fill="#EAE4DA" stroke="#C9A96E" stroke-width="1.25"/>
+            <rect x="1" y="66.25" width="64" height="2.75" fill="#C9A96E"/>
+            <defs><clipPath id="mc4"><rect x="1" y="5" width="64" height="64"/></clipPath></defs>
+            <line x1="1" y1="5" x2="65" y2="69" stroke="#C9A96E" stroke-width="0.5" opacity="0.15" clip-path="url(#mc4)"/>
+            <text x="33" y="38" text-anchor="middle" dominant-baseline="central" class="lgs4" font-size="21" font-weight="600" letter-spacing="4" fill="#07090F">AP</text>
+            <line x1="86" y1="15" x2="86" y2="61" stroke="#C9A96E" stroke-width="0.75" opacity="0.5"/>
+            <text x="102" y="31" dominant-baseline="central" class="lgs4" font-size="27" font-weight="600" letter-spacing="2.5" fill="#07090F">ANAND PALANISAMY</text>
+            <line x1="102" y1="47" x2="478" y2="47" stroke="#C9A96E" stroke-width="0.65" opacity="0.5"/>
+            <text x="103" y="61" dominant-baseline="central" class="lgb4" font-size="10" font-weight="500" letter-spacing="3.8" fill="#9A7A4E">PEGA LEAD BUSINESS ARCHITECT</text>
+          </svg>
+        </div>
+
+      </div><!-- /panels -->
+
+      <!-- Scale test -->
+      <div class="logo-sizes">
+        <div class="logo-sizes__label">Scale &amp; Legibility Test</div>
+        <div class="sizes-row">
+          <div class="size-item size-lg">
+            <span class="size-item__tag">Large — 360px</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 76">
+              <style>.sls { font-family:'Cormorant Garamond',Georgia,serif; } .slb { font-family:'Outfit',sans-serif; }</style>
+              <rect x="1" y="5" width="64" height="64" fill="#07090F" stroke="#C9A96E" stroke-width="1.25"/>
+              <rect x="1" y="66.25" width="64" height="2.75" fill="#C9A96E"/>
+              <text x="33" y="38" text-anchor="middle" dominant-baseline="central" class="sls" font-size="21" font-weight="600" letter-spacing="4" fill="#EDE9E3">AP</text>
+              <line x1="86" y1="15" x2="86" y2="61" stroke="#C9A96E" stroke-width="0.75" opacity="0.35"/>
+              <text x="102" y="31" dominant-baseline="central" class="sls" font-size="27" font-weight="600" letter-spacing="2.5" fill="#EDE9E3">ANAND PALANISAMY</text>
+              <line x1="102" y1="47" x2="478" y2="47" stroke="#C9A96E" stroke-width="0.65" opacity="0.4"/>
+              <text x="103" y="61" dominant-baseline="central" class="slb" font-size="10" font-weight="500" letter-spacing="3.8" fill="#C9A96E">PEGA LEAD BUSINESS ARCHITECT</text>
+            </svg>
+          </div>
+          <div class="size-item size-md">
+            <span class="size-item__tag">Medium — 240px</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 76">
+              <style>.sms{font-family:'Cormorant Garamond',Georgia,serif;} .smb{font-family:'Outfit',sans-serif;}</style>
+              <rect x="1" y="5" width="64" height="64" fill="#07090F" stroke="#C9A96E" stroke-width="1.25"/>
+              <rect x="1" y="66.25" width="64" height="2.75" fill="#C9A96E"/>
+              <text x="33" y="38" text-anchor="middle" dominant-baseline="central" class="sms" font-size="21" font-weight="600" letter-spacing="4" fill="#EDE9E3">AP</text>
+              <line x1="86" y1="15" x2="86" y2="61" stroke="#C9A96E" stroke-width="0.75" opacity="0.35"/>
+              <text x="102" y="31" dominant-baseline="central" class="sms" font-size="27" font-weight="600" letter-spacing="2.5" fill="#EDE9E3">ANAND PALANISAMY</text>
+              <line x1="102" y1="47" x2="478" y2="47" stroke="#C9A96E" stroke-width="0.65" opacity="0.4"/>
+              <text x="103" y="61" dominant-baseline="central" class="smb" font-size="10" font-weight="500" letter-spacing="3.8" fill="#C9A96E">PEGA LEAD BUSINESS ARCHITECT</text>
+            </svg>
+          </div>
+          <div class="size-item size-sm">
+            <span class="size-item__tag">Small — 160px</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 76">
+              <style>.ss2{font-family:'Cormorant Garamond',Georgia,serif;} .ss2b{font-family:'Outfit',sans-serif;}</style>
+              <rect x="1" y="5" width="64" height="64" fill="#07090F" stroke="#C9A96E" stroke-width="1.25"/>
+              <rect x="1" y="66.25" width="64" height="2.75" fill="#C9A96E"/>
+              <text x="33" y="38" text-anchor="middle" dominant-baseline="central" class="ss2" font-size="21" font-weight="600" letter-spacing="4" fill="#EDE9E3">AP</text>
+              <line x1="86" y1="15" x2="86" y2="61" stroke="#C9A96E" stroke-width="0.75" opacity="0.35"/>
+              <text x="102" y="31" dominant-baseline="central" class="ss2" font-size="27" font-weight="600" letter-spacing="2.5" fill="#EDE9E3">ANAND PALANISAMY</text>
+              <line x1="102" y1="47" x2="478" y2="47" stroke="#C9A96E" stroke-width="0.65" opacity="0.4"/>
+              <text x="103" y="61" dominant-baseline="central" class="ss2b" font-size="10" font-weight="500" letter-spacing="3.8" fill="#C9A96E">PEGA LEAD BUSINESS ARCHITECT</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /logo-section 1 -->
+
+
+    <!-- ═══════════════════════════════════════════════
+         LOGO 2: TYPOGRAPHIC
+    ════════════════════════════════════════════════ -->
+    <div class="logo-section">
+      <div class="logo-section__header">
+        <div class="logo-num">Logo Option 02</div>
+        <h2 class="logo-title">Typographic Logo</h2>
+        <p class="logo-desc">
+          Pure letterform treatment — no icon. "ANAND" in italic gold creates warmth;
+          "PALANISAMY" in semibold white creates authority. The weight and color contrast
+          between the two names is the entire design. A double rule + subtitle completes the system.
+        </p>
+      </div>
+
+      <div class="panels">
+
+        <!-- Dark -->
+        <div class="panel panel--dark">
+          <div class="panel__label">Dark background &nbsp;#07090F</div>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 98" aria-label="Logo V2 on dark">
+            <style>.t1s{font-family:'Cormorant Garamond',Georgia,serif;} .t1b{font-family:'Outfit',sans-serif;}</style>
+            <text x="0" y="38" dominant-baseline="baseline" class="t1s" font-size="42" font-weight="400" font-style="italic" letter-spacing="5" fill="#C9A96E">ANAND</text>
+            <circle cx="198" cy="24" r="2.5" fill="#C9A96E" opacity="0.55"/>
+            <text x="0" y="74" dominant-baseline="baseline" class="t1s" font-size="42" font-weight="600" letter-spacing="1.5" fill="#EDE9E3">PALANISAMY</text>
+            <line x1="0" y1="83" x2="356" y2="83" stroke="#C9A96E" stroke-width="0.75"/>
+            <line x1="0" y1="85.5" x2="356" y2="85.5" stroke="#C9A96E" stroke-width="0.25" opacity="0.45"/>
+            <text x="1" y="96" dominant-baseline="hanging" class="t1b" font-size="9.5" font-weight="500" letter-spacing="4" fill="#C9A96E" opacity="0.85">PEGA LEAD BUSINESS ARCHITECT</text>
+          </svg>
+        </div>
+
+        <!-- Mid-dark -->
+        <div class="panel panel--mid">
+          <div class="panel__label">Mid-dark &nbsp;#141D2E</div>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 98" aria-label="Logo V2 on mid-dark">
+            <style>.t2s{font-family:'Cormorant Garamond',Georgia,serif;} .t2b{font-family:'Outfit',sans-serif;}</style>
+            <text x="0" y="38" dominant-baseline="baseline" class="t2s" font-size="42" font-weight="400" font-style="italic" letter-spacing="5" fill="#C9A96E">ANAND</text>
+            <circle cx="198" cy="24" r="2.5" fill="#C9A96E" opacity="0.55"/>
+            <text x="0" y="74" dominant-baseline="baseline" class="t2s" font-size="42" font-weight="600" letter-spacing="1.5" fill="#EDE9E3">PALANISAMY</text>
+            <line x1="0" y1="83" x2="356" y2="83" stroke="#C9A96E" stroke-width="0.75"/>
+            <line x1="0" y1="85.5" x2="356" y2="85.5" stroke="#C9A96E" stroke-width="0.25" opacity="0.45"/>
+            <text x="1" y="96" dominant-baseline="hanging" class="t2b" font-size="9.5" font-weight="500" letter-spacing="4" fill="#C9A96E" opacity="0.85">PEGA LEAD BUSINESS ARCHITECT</text>
+          </svg>
+        </div>
+
+        <!-- White -->
+        <div class="panel panel--white">
+          <div class="panel__label">White &nbsp;#FFFFFF</div>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 98" aria-label="Logo V2 on white">
+            <style>.t3s{font-family:'Cormorant Garamond',Georgia,serif;} .t3b{font-family:'Outfit',sans-serif;}</style>
+            <text x="0" y="38" dominant-baseline="baseline" class="t3s" font-size="42" font-weight="400" font-style="italic" letter-spacing="5" fill="#C9A96E">ANAND</text>
+            <circle cx="198" cy="24" r="2.5" fill="#C9A96E" opacity="0.7"/>
+            <text x="0" y="74" dominant-baseline="baseline" class="t3s" font-size="42" font-weight="600" letter-spacing="1.5" fill="#07090F">PALANISAMY</text>
+            <line x1="0" y1="83" x2="356" y2="83" stroke="#C9A96E" stroke-width="0.75"/>
+            <line x1="0" y1="85.5" x2="356" y2="85.5" stroke="#C9A96E" stroke-width="0.25" opacity="0.6"/>
+            <text x="1" y="96" dominant-baseline="hanging" class="t3b" font-size="9.5" font-weight="500" letter-spacing="4" fill="#9A7A4E" opacity="0.9">PEGA LEAD BUSINESS ARCHITECT</text>
+          </svg>
+        </div>
+
+        <!-- Light warm -->
+        <div class="panel panel--light">
+          <div class="panel__label">Light warm &nbsp;#F2EDE6</div>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 98" aria-label="Logo V2 on light warm">
+            <style>.t4s{font-family:'Cormorant Garamond',Georgia,serif;} .t4b{font-family:'Outfit',sans-serif;}</style>
+            <text x="0" y="38" dominant-baseline="baseline" class="t4s" font-size="42" font-weight="400" font-style="italic" letter-spacing="5" fill="#C9A96E">ANAND</text>
+            <circle cx="198" cy="24" r="2.5" fill="#C9A96E" opacity="0.7"/>
+            <text x="0" y="74" dominant-baseline="baseline" class="t4s" font-size="42" font-weight="600" letter-spacing="1.5" fill="#07090F">PALANISAMY</text>
+            <line x1="0" y1="83" x2="356" y2="83" stroke="#C9A96E" stroke-width="0.75"/>
+            <line x1="0" y1="85.5" x2="356" y2="85.5" stroke="#C9A96E" stroke-width="0.25" opacity="0.6"/>
+            <text x="1" y="96" dominant-baseline="hanging" class="t4b" font-size="9.5" font-weight="500" letter-spacing="4" fill="#9A7A4E" opacity="0.9">PEGA LEAD BUSINESS ARCHITECT</text>
+          </svg>
+        </div>
+
+      </div><!-- /panels -->
+
+      <!-- Scale test -->
+      <div class="logo-sizes">
+        <div class="logo-sizes__label">Scale &amp; Legibility Test</div>
+        <div class="sizes-row">
+          <div class="size-item size-lg">
+            <span class="size-item__tag">Large — 360px</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 98">
+              <style>.xl1{font-family:'Cormorant Garamond',Georgia,serif;} .xl2{font-family:'Outfit',sans-serif;}</style>
+              <text x="0" y="38" dominant-baseline="baseline" class="xl1" font-size="42" font-weight="400" font-style="italic" letter-spacing="5" fill="#C9A96E">ANAND</text>
+              <circle cx="198" cy="24" r="2.5" fill="#C9A96E" opacity="0.55"/>
+              <text x="0" y="74" dominant-baseline="baseline" class="xl1" font-size="42" font-weight="600" letter-spacing="1.5" fill="#EDE9E3">PALANISAMY</text>
+              <line x1="0" y1="83" x2="356" y2="83" stroke="#C9A96E" stroke-width="0.75"/>
+              <line x1="0" y1="85.5" x2="356" y2="85.5" stroke="#C9A96E" stroke-width="0.25" opacity="0.45"/>
+              <text x="1" y="96" dominant-baseline="hanging" class="xl2" font-size="9.5" font-weight="500" letter-spacing="4" fill="#C9A96E" opacity="0.85">PEGA LEAD BUSINESS ARCHITECT</text>
+            </svg>
+          </div>
+          <div class="size-item size-md">
+            <span class="size-item__tag">Medium — 240px</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 98">
+              <style>.xm1{font-family:'Cormorant Garamond',Georgia,serif;} .xm2{font-family:'Outfit',sans-serif;}</style>
+              <text x="0" y="38" dominant-baseline="baseline" class="xm1" font-size="42" font-weight="400" font-style="italic" letter-spacing="5" fill="#C9A96E">ANAND</text>
+              <circle cx="198" cy="24" r="2.5" fill="#C9A96E" opacity="0.55"/>
+              <text x="0" y="74" dominant-baseline="baseline" class="xm1" font-size="42" font-weight="600" letter-spacing="1.5" fill="#EDE9E3">PALANISAMY</text>
+              <line x1="0" y1="83" x2="356" y2="83" stroke="#C9A96E" stroke-width="0.75"/>
+              <line x1="0" y1="85.5" x2="356" y2="85.5" stroke="#C9A96E" stroke-width="0.25" opacity="0.45"/>
+              <text x="1" y="96" dominant-baseline="hanging" class="xm2" font-size="9.5" font-weight="500" letter-spacing="4" fill="#C9A96E" opacity="0.85">PEGA LEAD BUSINESS ARCHITECT</text>
+            </svg>
+          </div>
+          <div class="size-item size-sm">
+            <span class="size-item__tag">Small — 160px</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 98">
+              <style>.xs1{font-family:'Cormorant Garamond',Georgia,serif;} .xs2{font-family:'Outfit',sans-serif;}</style>
+              <text x="0" y="38" dominant-baseline="baseline" class="xs1" font-size="42" font-weight="400" font-style="italic" letter-spacing="5" fill="#C9A96E">ANAND</text>
+              <circle cx="198" cy="24" r="2.5" fill="#C9A96E" opacity="0.55"/>
+              <text x="0" y="74" dominant-baseline="baseline" class="xs1" font-size="42" font-weight="600" letter-spacing="1.5" fill="#EDE9E3">PALANISAMY</text>
+              <line x1="0" y1="83" x2="356" y2="83" stroke="#C9A96E" stroke-width="0.75"/>
+              <line x1="0" y1="85.5" x2="356" y2="85.5" stroke="#C9A96E" stroke-width="0.25" opacity="0.45"/>
+              <text x="1" y="96" dominant-baseline="hanging" class="xs2" font-size="9.5" font-weight="500" letter-spacing="4" fill="#C9A96E" opacity="0.85">PEGA LEAD BUSINESS ARCHITECT</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /logo-section 2 -->
+
+
+    <!-- Notes -->
+    <div class="note">
+      <p>
+        <strong>Logo 1 (Mark + Wordmark):</strong> The AP square mark can be extracted and used standalone as a favicon, LinkedIn profile image, or email signature icon. Works at all sizes. Best when you need instant recognition in a compact space.
+      </p>
+      <br/>
+      <p>
+        <strong>Logo 2 (Typographic):</strong> The italic gold "ANAND" + semibold white "PALANISAMY" contrast is the entire design decision. Sophisticated and memorable at large sizes. At very small sizes (&lt;140px), reduce to one line or use Logo 1's mark instead.
+      </p>
+      <br/>
+      <p>
+        <strong>Colors used:</strong> Gold <code style="color:#C9A96E">#C9A96E</code> · Dark <code style="color:#8E7347">#8E7347</code> · Near-black <code style="color:#EDE9E3">#07090F</code> · Warm white <code style="color:#EDE9E3">#EDE9E3</code>
+      </p>
+    </div>
+
+  </div><!-- /showcase -->
+</body>
+</html>
